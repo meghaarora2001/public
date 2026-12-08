@@ -185,11 +185,6 @@ module openconfig-transport-line-common {
       description
           "Sets the admin state of the optical-port";
     }
-  }
-
-  grouping transport-line-common-port-state {
-    description
-      "Operational state data describing optical line ports";
 
     leaf optical-port-type {
       type identityref {
@@ -197,10 +192,13 @@ module openconfig-transport-line-common {
       }
       description
         "For physical ports belonging to optical transport
-        devices, this indicates the type of optical port.  This is an
-        informational field that should be made available by the
-        device.";
+        devices, this sets the type of optical port.";
     }
+  }
+
+  grouping transport-line-common-port-state {
+    description
+      "Operational state data describing optical line ports";
 
     leaf tilt {
       type decimal64 {
